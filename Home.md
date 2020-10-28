@@ -1,4 +1,4 @@
-All documentation regarding Windows Firewall Ruleset is located in following locations:
+All documentation regarding Windows Firewall Ruleset is located in the following locations:
 
 1. In the [Readme](https://github.com/metablaster/WindowsFirewallRuleset/tree/master/Readme) folder
 
