@@ -1,6 +1,6 @@
 All documentation regarding Windows Firewall Ruleset is located in the following locations:
 
-1. In the [Readme](https://github.com/metablaster/WindowsFirewallRuleset/tree/master/Readme) folder
+1. In the [docs](https://github.com/metablaster/WindowsFirewallRuleset/tree/master/docs) folder
 
 2. Information about individual rules can be viewed by double clicking on rule in GPO (Local Group Policy),\
 same rule descriptions can also be searched with Visual Studio Code
